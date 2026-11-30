@@ -1,46 +1,45 @@
-# Hi There! 👋 I'm Juan
+# Juan Cruz Rodríguez
 
-**I'm Developer**
+**ABAP Cloud Developer · SAP Process Automation & Clean Core**
 
-I'm Python developer and Student of Software Engineer at  <a href="https://www.unlu.edu.ar/carg-sistemas-1713.html"> UNLu </a>.
-<br>
-I love the technology and math. 
-<br>
-I'm currently studing React with TypeScript from the Frond-end side and Django-Rest-Framework from the Back-end side.
-<br>
+[Portfolio (EN)](https://jbrodi99.github.io/en/) · [CV (PDF)](https://jbrodi99.github.io/cv/juan-cruz-rodriguez-en.pdf) · [LinkedIn](https://www.linkedin.com/in/juan-cruz-rodriguez-731609218/) · [Email](mailto:juancruz.99.jcr@gmail.com)
 
- #
+ABAP Cloud developer with a full-stack SAP profile (RAP, EML, CAP on BTP, UI5 / Fiori), currently working on an SAP ECC to S/4HANA migration. Based in Luján, Buenos Aires, Argentina (remote or hybrid).
 
- ### Lenguajes and tools
+---
 
-<img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-<img align="left" alt="Javascript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-<img align="left" alt="Typescript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-<img align="left" alt="Linux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-plain.svg" />
-<img align="left" alt="Django" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" />
-<img align="left" alt="React.js" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-<img align="left" alt="React.js" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-<img align="left" alt="React.js" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
+## Clean Core Process Automation
 
-<br>
+Automating real finance, tax and maintenance processes on SAP S/4HANA while keeping extensions upgrade-safe using only **tier-A clean core APIs**:
 
-### Github stats 
+- **DRC unified tax reporting**: extended standard DRC reports to consolidate multiple PDFs per filing into a single TXT file — **~80% smaller output**, shorter processing time and simpler submission to regulators.
+- **Released BAdIs & coding block**: implemented business-specific validations on standard processes through released BAdIs and refactored cross-cutting value derivation in the coding block for consistent postings.
+- **Adobe Forms (SFP)**: built forms that collect and group line items to be settled for taxes.
+- **Fiori without BTP & PM automation**: built analytical Fiori Elements apps on SAP RAP and automated Plant Maintenance (PM) order workflows, extending Fiori apps on-stack via `UI5_REPOSITORY_LOAD` with no BTP dependency.
 
-![Jbrodi99 GitHub stats](https://github-readme-stats.vercel.app/api?username=jbrodi99&show_icons=true&theme=radical)
+## AI-Augmented Development
 
+I integrate AI coding agents into daily engineering — **Claude Code**, **Codex**, **Antigravity CLI** and **[Herdr](https://github.com/herdrdev/herdr)** — for planning, implementation, review and test verification without compromising code quality.
 
-<details>
-  <summary>
-    <h3>
-      My Coding Journey
-    </h3>
-  </summary>
-  I start in IT world in 2023 when I began my study at university. Then I was enchanted by technology and mathematics.
-  I always try to find the best solution for the problems, I prioritize the clean code and good practices.
-</details>
- 
-<!---
-jbrodi99/jbrodi99 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- **Public proof of workflow**: my portfolio ([`jbrodi99/jbrodi99.github.io`](https://github.com/jbrodi99/jbrodi99.github.io)) was built by orchestrating specialized agents with explicit file ownership, handoff notes and automated quality gates (Astro, TypeScript strict, Vitest, Playwright + axe-core). The workflow, task briefs, handoffs and reviews are documented in [`docs/`](https://github.com/jbrodi99/jbrodi99.github.io/tree/main/docs) and [`PLAN.md`](https://github.com/jbrodi99/jbrodi99.github.io/blob/main/PLAN.md).
+
+## Selected Experience & Background
+
+- **Journal Entry Portal (Tech Lead, PoC → Production)**: designed and led an end-to-end portal (`SAP UI5` + `TypeScript` → `SAP CAP` on BTP → `SAP RAP` + `ABAP EML`) for an enterprise e-commerce/fintech client in LATAM. Replaced Excel + Jira workflows with upload-time validation and streamlined approvals: **12,000+ journal entries processed**, **thousands of concurrent users** during financial closings, and considerably shorter SLA turnaround times.
+- **Education & Teaching**: 4th-year B.Sc. in Information Systems at Universidad Nacional de Luján (UNLu); former Programming Teaching Assistant in C (Introduction to Programming & Structured Programming).
+- **In Progress & Applied AI**: preparing for **CompTIA Security+**; exploring applied AI for enterprise automation (**LangChain**, **LangGraph**, **RAG**) and contributing to an internal generative-AI chatbot project.
+
+## Stack
+
+| Area | Technologies |
+| --- | --- |
+| **ABAP Cloud & RAP** | ABAP Cloud, ABAP OO, SAP RAP, ABAP EML, CDS, OData V4 |
+| **Clean Core & Extensibility** | Released BAdIs, Released APIs (tier A), ECC → S/4HANA migration, Adobe Forms (SFP), DRC |
+| **SAP UI5 & Fiori** | SAP UI5, Fiori Elements, Fiori freestyle, TypeScript, `UI5_REPOSITORY_LOAD` |
+| **SAP BTP & CAP** | SAP CAP (Node.js), SAP BTP, Destinations, Principal propagation, SAP HANA |
+| **AI & Tooling** | Claude Code, Codex, Antigravity CLI, Herdr, LangChain, LangGraph, RAG, Git |
+| **Other** | Agile/Scrum, Java, Python, C, Firebird |
+
+---
+
+Versión en español del portfolio: [jbrodi99.github.io](https://jbrodi99.github.io/)
